@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ona Alric</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/931388631_2305073453559131_8416442828116523518_n.jpg" alt="Ona Alric" class="foto-perfil" />
+      <h1>Ona Alric</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Hola, soy Ona y tengo 18 años. Voy al colegio todos los días y estoy en mi último año. También voy al gimnasio porque me gusta entrenar y sentirme bien. Me encanta juntarme con mis amigos para charlar, reírnos y pasar el rato. Y siempre escucho música, a todas horas y en todos lados.
+        </p>
+        <p>
+Voy a extrañar mucho el colegio. Voy a extrañar a mis amigas, los recreos, las risas y todos los recuerdos que hicimos acá.
+      <img src="recursos/fotos/girls.jpg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Omar Courtz </li>
+        <li>Anuel AA </li>
+        <li>Ñengo Flow </li>
+        <li>Taylor Swift</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>El origen</li>
+        <li>Vision Quest</li>
+        <li>500 días con ella</li>
+        <li>Rápidos y furiosos</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/WhatsApp Ptt 2026-12-01 at 2.09.31 AM.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Risas, Juegos, Infancia e inocencia asi recuerso mi paso al jardin</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/939319647_1807753567123894_524211367559046534_n.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Ahi para la etapa del primario comenzaron a haber nuevas responabilidades y a formarme como persona</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/938583591_2421207802017306_8226709652651488717_n.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Una etapa llena de errores y aprendizajes donde te sueltan para que aprendas pero te acompañan para hacerte sentir segura</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/935393220_1455538919484327_6725485610960330326_n.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/519a.jpeg" alt="Momento 1">
+              <div class="caption">
+                  <h3>colectivo que me lleva al colegio</h3>
+                  <p>Cada mañana...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/938705766_1152411130605097_6864256935421127242_n.jpg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los pasillos que tanto caminamos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/928598455_2446158636215572_7872555651078571131_n.jpg" alt="Momento 3">
+              <div class="caption">
+                  <h3>La entrada del colegio</h3>
+                  <p>11 de abril 445</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí a tolerar más a la gente.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que no confíen en todos y en todo, y que tengan una mirada autocrítica.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar a mis amigas, las risas y los recuerdos.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

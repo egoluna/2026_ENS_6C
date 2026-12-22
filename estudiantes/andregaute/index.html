@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alan Alvarez</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/imagen perfil.jpeg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Leon Andre Gaute</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+        Rol del curzo el bago y gracioso 
+        </p>
+        <p>
+          Soy bago y hago poco pero cuando tengo que sacar materias me pongo las pilas y aprendo siempre
+        </p>
+      </div>
+      <img src="recursos/fotos/imagen secundaria.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li> el tano pastita </li>
+        <li> no les da </li>
+        <li> telefono </li>
+        <li> safari </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li> Tron </li>
+        <li> Obsession </li>
+        <li> Vivarium</li>
+        <li> Harry Potter </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/WhatsApp Audio 2026-12-02 at 8.44.39 PM.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p> etapa de amigos</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/imagen jardin 2.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>etapa de estudio</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/imagen primaria3.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>etapa de amigos y acnecdotas</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/imagen secundaria 5.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/parada de colectivo.png" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>cada mañana y medio dia brandsen</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/escuela.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué vas a extrañar mas y menos?</button>
+        <div class="acordeon-contenido">
+          <p> lo que mas voy a extrñar es compartir con mis amigos y crear acnecdotas nuevas cada dia </p>
+        </div>
+
+        <button class="acordeon-btn">¿Cuál es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p> mi lugar favorito son los sillones del hall</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué aprendizaje te deja la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>el principal aprendisaje que me deja es disfrutar cada etapa de la vida</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
