@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabriel reynoso </title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/gabi.jpeg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Gabriel Reynoso</h1>
+      <p>""</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          gabi fue uno de los alumnos más apasionados por el league of legends y
+          Siempre dispuesto a ayudar, destacó por su curiosidad y creatividad.
+          Su objetivo es estudiar seguridad e higiene para poder salir del pozo que es bahia blanca jaja lol 
+        </p>
+      </div>
+      <img src="recursos/fotos/gabi con rafa.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Mis recuerdos favoritos</h2>
+      <ul>
+        <li>que me reciban mis amigos en la escuela </li>
+        <li>Los proyectos en grupo con sophie </li>
+        <li> estudiar con gonzalo y penny </li>
+        <li>hacer sentir orgullosa a mi mamá </li>
+      </ul>
+    </section>
+
+    <section class="podcast">
+      <h2>🎧 Mi mensaje para mis compañeros</h2>
+      <audio controls>
+        <source src="recursos/audios/WhatsApp Ptt 2026-12-09 at 11.08.16.ogg" type="audio/ogg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>me acuerdo que iba a la mañana y de ahi le agarre odio a madrugar</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/gabi jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>en primaria aumente de peso y era re chistoso pq me quedaron los mismos cachetes </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/gabi chico.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+   <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>en secundaria me puse bastante vago pero siempre intentando ser buena persona </p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/gabi con luki todo mal.jpeg" alt="Foto Secundaria">
+    </div>
+
+  </div>
+          <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/Captura de pantalla 2026-12-09 105559.png" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Cada mañana m tomaba este bondi siempre tarde lpm </p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/cortada.png" alt="Momento 2">
+              <div class="caption">
+                  <h3>larga vida a la cortada </h3>
+                  <p>Los mejores recuerdos con amigos antes de entrar fueron aca </p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina .png" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué vas a extrañar mas y que menos?</button>
+        <div class="acordeon-contenido">
+          <p>voy a extrañar los mates en la escuela y mi banco en el curso </p>
+        </div>
+
+        <button class="acordeon-btn">¿cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>mi banco en el curso y la huerta </p>
+        </div>
+
+        <button class="acordeon-btn">¿Que aprendisaje te deja la secundaria ?</button>
+        <div class="acordeon-contenido">
+          <p>a ser mas responsable con las tareas </p>
+        </div>
+        
+        <button class="acordeon-btn">¿Qué se siente Que no vas a volver a ver a las mismas personas todos los dias ?</button>
+        <div class="acordeon-contenido">
+          <p>no siento mucho la posta me alegra y les deseo lo mejor </p>
+        </div>
+        
+        <button class="acordeon-btn">¿Qué se siente entrar en esta nueva etapa de la vida?</button>
+        <div class="acordeon-contenido">
+          <p>se siente ansioso y bastante loco </p>
+        </div>
+
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
