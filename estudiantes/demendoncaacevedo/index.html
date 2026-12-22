@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentina de Mendonça</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/imagenes/IMG_2.jpeg" alt="Valentina" class="foto-perfil" />
+      <h1>Valentina de Mendonça</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Valen se caracteriza por ser una persona amable, dulce y algo tímida al principio, pero divertida cuando entra en confianza.
+Disfruta de escuchar música, leer, mirar películas y series, cocinar y compartir momentos con sus amigas.
+Su próximo objetivo es estudiar Matemática Aplicada.
+        </p>
+      </div>
+      <img src="recursos/imagenes/IMG_0940.JPEG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+     <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Hausewife-Tate Mcrae</li>
+        <li>MIGAJAS-BOM, Miranda, LALI </li>
+        <li>Difficult Love-Malcolm Todd</li>
+        <li>She'll be the one-Shawn Mendes </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Percy Jackson y los dioses del Olimpo </li>
+        <li>Heated Rivalry </li>
+        <li>Friends </li>
+        <li>A todos los chicos de los que me enamoré</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audio/Audio info.m4a" type="audio/mp4" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín 905</h3>
+    <p>Fue una etapa que recuerdo con alegría, donde conocí a amigas muy importantes para mi en el presente.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/imagenes/WhatsApp Image 2026-12-01 at 20.22.16.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria N21</h3>
+    <p>Fue una escuela la cual me enseño muchisimo, ya sea como a nivel academico como a nivel personal.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/imagenes/WhatsApp Image 2026-12-01 at 20.26.42.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria, Ciclo Básico y Normal</h3>
+    <p>Escuelas de las cuales me llevo un recuerdo hermoso, y que me ayudaron a construír la persona que soy. </p>
+    <div class="galeria-etapa">
+      <img src="recursos/imagenes/IMG_0708.JPEG" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/imagenes/WhatsApp Image 2026-12-01 at 19.55.54.jpeg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Cada mañana...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/imagenes/IMG_1706.JPEG" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/imagenes/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué vas a extrañar mas y que menos?</button>
+        <div class="acordeon-contenido">
+          <p>Voy aestrañar mucho ver a mis amigas y amigos del curso todos los días, los mates en el aula y las clases de matemática, y voy a extrañar muy poco los retos de los profes. </p>
+        </div>
+
+        <button class="acordeon-btn">¿Cuàl es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugar favorito de la escuela es la esquina del patio donde nos sentamos cuando no hay tanta gente y hay tranquilidad. </p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué aprendizaje te deja la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Me ayudo muchisimo a aprender a razonar y construir mi pensamiento critico, ademas dejandome otros aprendizajes mas personales como las amistades y cómo manejame en el mundo. </p>
+        </div>
+
+        <button class="acordeon-btn">¿Què se siente saber que ya no vas a ver a las mismas personas todos los dias?</button>
+        <div class="acordeon-contenido">
+          <p>Siento tisteza, pero a la vez entiendo que es una nueva etapa la que vamos a empezar y los recuerdos que tuve co n mis compañeros me van a quedar para siempre.</p>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

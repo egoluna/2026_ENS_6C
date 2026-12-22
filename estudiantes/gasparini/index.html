@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sophia Gasparini</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/secundaria.jpg" alt="Gasparini Sophia" class="foto-perfil" />
+      <h1>Sophia Gasparini</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Nunca fui muy buena describiéndome, por ahí porque siento que soy una mezcla de muchas cosas, incluso de algunas que se contradicen entre sí. Soy una persona que piensa demasiado, que se cuestiona constantemente las cosas y que difícilmente se conforma con una respuesta simple. Me gusta tener mis propias opiniones, aprender sobre aquello que me genera curiosidad y entender el porqué de las cosas.
+        </p>
+        <p>
+          Tengo muchas expectativas sobre mi futuro y, aunque a veces la incertidumbre me juega en contra, disfruto imaginar todo lo que todavía me queda por vivir. Creo que gran parte de lo que soy se lo debo a las experiencias que atravesé, tanto a las buenas y sobre todo a las malas. No considero que tenga una personalidad completamente definida, sino que todavía estoy descubriendo quién soy y quién quiero llegar a ser.
+        </p>
+      </div>
+    <img src="recursos/fotos/ultimo dia.png" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Franz Ferdinand</li>
+        <li>Måneskin </li>
+        <li>Muse </li>
+        <li>Linkin Park</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li> House md </li>
+        <li> Dexter </li>
+        <li> AHS </li>
+        <li> Saw (2004)  </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota...</h2>
+      <audio controls>
+        <source src="recursos/audios/audio.mp3" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Creo que el jardín es una de las etapas más inocentes de la vida, en la que todavía no existe esa necesidad de cuestionarnos constantemente las cosas ni de preocuparnos por lo que podría llegar a pasar en un futuro. Era una época en la que aprender significaba jugar y descubrir. En esa etapa uno no deseaba crecer, solo importaba el presente inmediato.
+Hoy considero que una de las cosas más lindas de esa etapa era la capacidad de disfrutar del presente sin estar pensando constantemente en lo que vendría después.
+</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardìn.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Considero que la primaria es una etapa de transición entre la inocencia de la infancia y el comienzo de una mayor conciencia sobre la realidad. Comenzamos a construir una imagen de nosotros mismos, muchas veces condicionada por las opiniones de los demás, intentando copiar a nuestros amiguitos o a nuestros hermanos, queriendo ser adultos.
+Es interesante pensar en cuánto de lo que somos actualmente se empezó a formar durante esos años, sin que fuéramos conscientes de ello. Muchas situaciones que en su momento parecían insignificantes probablemente hayan influido en nuestra personalidad y en nuestra forma de relacionarnos con los demás.
+</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Sin dudas, considero que la secundaria fue la etapa que más me transformó como persona. Más allá de los conocimientos académicos, fueron años en los que aprendí a cuestionar, a formar mis propias opiniones y a replantearme muchas ideas que antes daba por sentadas. 
+Ahora que se está terminando esta etapa, no siento nostalgia por dejarla atrás, sino felicidad por finalmente cerrar una etapa que durante mucho tiempo esperé que terminara. Valoré todo lo que me dejó, pero siempre anhelé comenzar la etapa universitaria, poder dedicarme a estudiar lo que realmente me interesa y empezar a construir el futuro que tanto imaginé. Soy consciente de que vendrán nuevas dificultades y frustraciones, pero también espero encontrar nuevos aprendizajes, experiencias y oportunidades. Me alegra terminar esta etapa, no porque no haya sido importante, sino porque finalmente puedo comenzar aquella que siempre quise vivir.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela...</h2> 
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/parada de colectivo.png" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Cada mañana...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/entrada.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+       <div class="acordeon">
+        <button class="acordeon-btn">¿Qué vas a extrañar más y qué menos?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que más voy a extrañar es la facilidad que tiene ésta etapa, obviamente tuvo y tiene partes difíciles, pero la vida después del secundario va a tener dificultades mayores.
+          Lo que menos voy a extrañar es psicología y la bitácora de mierda.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Cuál es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>El sillón de la sala silenciosa de la biblioteca, es un muy buen lugar.</p>
+        </div>
+
+          <button class="acordeon-btn">¿Qué aprendizaje te deja la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Los vínculos no son tan sencillos como uno podría imaginarlos, y muchas veces esos vínculos no deben ser forzados ni terminados abruptamente: algunas veces el tiempo puede mejorar las cosas, y a veces solo dejar lindos recuerdos.</p>
+        </div>
+
+          <button class="acordeon-btn">¿Qué se siente saber que no vas a volver a ver a las mismas personas todos los días?</button>
+        <div class="acordeon-contenido">
+          <p>Me deja con ganas de conocer a nuevas personas, de llenar mi vida con nuevos vínculos e intentar mantener algunos de los que ya tengo.</p>
+        </div>
+
+          <button class="acordeon-btn">¿Qué se siente entrar en esta nueva etapa de la vida?</button>
+        <div class="acordeon-contenido">
+          <p>Se siente liberador, al fin estar en la universidad, donde siempre quise estar.</p>
+        </div>
+
+          <button class="acordeon-btn">¿Qué momento de estos años te gustaría poder volver a vivir?</button>
+        <div class="acordeon-contenido">
+          <p>La Vida es Corto. La pasé muy bien y me cague de risa.</p>
+        </div>
+
+          <button class="acordeon-btn">¿Hay algo que te hubiera gustado hacer y te quedó pendiente durante la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Debe haber algo, pero creo que hice todo lo que quería hacer en la forma en la que quería hacerlo.</p>
+        </div>
+
+          <button class="acordeon-btn">¿Qué persona de la escuela sentís que influyó más en vos y por qué?</button>
+        <div class="acordeon-contenido">
+          <p>La profe de IPC, Marcela Diez. Me hizo ver al acto de estudiar de una forma en la que pensé que nunca podría hacer, y creo que me va servir en el futuro.</p>
+        </div>
+
+          <button class="acordeon-btn">Si pudieras darle un consejo a tu versión de primer año, ¿qué le dirías?</button>
+        <div class="acordeon-contenido">
+          <p>Que no se enrosque en lo que puedan llegar a pensar los demás, a las personas no les importa lo que hagas o lo que digas, no le des peso a algo que no importa.</p>
+        </div>
+  
+        <button class="acordeon-btn">¿Te sentís preparado para soltar las cosas de la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Completamente, nunca me sentí muy aferrada a ésta etapa, siempre la tomé como una etapa en medio de la que verdaderamente quiero.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

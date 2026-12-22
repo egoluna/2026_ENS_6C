@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tomas calderone</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/WhatsApp Image 2026-11-30 at 9.58.15 PM.jpeg" alt="tomas calderone" class="foto-perfil" />
+      <h1>Tomas Calderone</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          soy tomas calderone soy alumno de 6to c y la verdad que este año me dejo muchas cosas buenas como malas pero la verdad que fue un año muy lindo me cuesta mucho pensar en que el año que viene no voy a volver a la escuela sino que tengo que pensar en que hacer de mi futuro y eso la verdad que me da miedo por no llegar a tener el futuro que quiero
+        </p>
+        <p>
+         
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>aprenderas a llorar  </li>
+        <li>indiferentes </li>
+        <li>banda de nv </li>
+        <li>tapa la cara </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>el mentalista  </li>
+        <li>the notebook</li>
+        <li>cars </li>
+        <li>toy story </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/WhatsApp Ptt 2026-12-02 at 11.44.06 PM.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>habia una profe que siempre cantaba una cancion por su nombre</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 11.22.04 PM.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>en la primaria jugaba contra mi hermano y los amigos en los recreos</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 11.02.18 PM.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>cuando laura nos hizo una sorpresa</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 10.47.26 AM.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 11.26.38 PM.jpeg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Cada mañana...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/escuela.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 11.26.38 PM (1).jpeg" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que hay que disfrutar mas porque todo tiene un fin</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten y que no se pongan mal por terminar sino que esten felices porque vivieron una etapa muy linda </p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>todo voy a extrañar</p>
+        </div>
+         <button class="acordeon-btn">¿Qué momento de estos años te gustaría poder volver a vivir?</button>
+        <div class="acordeon-contenido">
+          <p>el viaje a bariloche</p>
+        </div>
+         <button class="acordeon-btn">¿Hay algo que te hubiera gustado hacer y te quedó pendiente durante la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>yo creo que no hice todo lo que quise</p>
+        </div>
+         <button class="acordeon-btn">¿Qué persona de la escuela sentís que influyó más en vos y por qué?</button>
+        <div class="acordeon-contenido">
+          <p>todos influyeron en mi vida porque con todos aprendi cosas nuevas</p>
+        </div>
+         <button class="acordeon-btn">Si pudieras darle un consejo a tu versión de primer año, ¿qué le dirías?</button>
+        <div class="acordeon-contenido">
+          <p>que estudie un poco mas</p>
+        </div>
+         <button class="acordeon-btn">¿Cómo te gustaría que te recuerden tus compañeros cuando termine esta etapa?</button>
+        <div class="acordeon-contenido">
+          <p>como ellos quieran porque con cada uno vivi cosas diferentes</p>
+        </div>
+         <button class="acordeon-btn">¿Te sentís preparado para soltar las cosas de la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>la verdad que no</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
