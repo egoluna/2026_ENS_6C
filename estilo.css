@@ -1,0 +1,312 @@
+/* Estilo general */
+@font-face {
+  font-family: 'permanent';
+  src: url("recursos/fonts/permanent-marker-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'englebert';
+  src: url("recursos/fonts/englebert-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'animastic';
+  src: url('recursos/fonts/amatic-sc-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/* sedgwick-ave-display-latin-400-normal */
+@font-face {
+  font-family: 'Sedgwick Ave Display';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(recursos/fonts/sedgwick-ave-display-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+body {
+  margin: 0;
+  font-family:'englebert', "Corbel", sans-serif;  
+  background:#e1dab6;
+  color:#770019;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+
+/* Efecto Parallax */
+header {
+  position: relative;
+  height: 100vh;
+  background-image: url('recursos/portada.jpeg');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  transition: background-position 0.1s;
+}
+
+.overlay {
+
+  color: white;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  text-align: start;
+  text-shadow: 3px 3px #ff5100;;
+  font-family:'englebert','animastic','Courier New', Courier, monospace; 
+
+}
+
+.overlay h1 {  
+  font-size: 4em;  
+  animation: fadeInDown 1.5s ease;
+  padding: 10px 10px;  
+  
+  margin:0px;
+}
+
+.overlay h2 {  
+  font-size: 3em;
+  animation: fadeInUp 2s ease;
+  padding: 10px 5px;  
+  
+}
+
+/***********************************************************************************************/
+
+/* --- CARRUSEL CON EFECTO FADE --- */
+.momentos {
+  padding: 60px 20px;
+  background: #cccccc;
+}
+
+.momentos h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.carousel-fade {
+  position: relative;
+  width: 90%;
+  max-width: 1400px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.slide {
+  display: none;
+  position: absolute;
+  width: 100%;
+  max-height: 787px;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.slide.active {
+  display: block;
+  opacity: 1;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  max-height: 787px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* --- Texto sobre las imágenes --- */
+.caption {
+  position: absolute;
+  bottom: 30px;
+  left: 0;
+  width: 100%;
+  color: white;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+  animation: fadeText 1s ease;
+}
+
+.caption h3 {
+  font-size: 1.8em;
+  margin-bottom: 5px;
+}
+
+.caption p {
+  font-size: 1.1em;
+  margin: 0;
+}
+
+@keyframes fadeText {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Botones */
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: none;
+  font-size: 2em;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background 0.3s;
+  z-index: 10;
+}
+
+.prev:hover,
+.next:hover {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.prev {
+  left: 15px;
+}
+
+.next {
+  right: 15px;
+}
+
+/* Ajuste para pantallas chicas */
+@media (max-width: 600px) {
+  .slide img {
+    height: 300px;
+    width: 100%;
+  }
+
+  .caption h3 {
+    font-size: 1.3em;
+  }
+
+  .caption p {
+    font-size: 1em;
+  }
+}
+
+/* Sección estudiantes */
+.estudiantes {
+  padding: 60px 20px;
+}
+
+.estudiantes h2 {
+  margin-bottom: 40px;
+  font-size: 2em;
+  color: #444;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+/* Cards */
+.grid-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Centra todas las filas, incluso la última */
+  align-items: center;
+  gap: 25px;
+  width: 80%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.card {
+  width: 260px; /* Ancho fijo para que mantengan tamaño parejo y se centren */
+  background-color:  #770019;
+  color:azure;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(129, 205, 145, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  overflow: hidden;
+  opacity: 0;
+  transform: scale(0.9) translateY(50px);
+
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card h3 {
+  color:azure;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  color:azure;
+  margin-bottom: 15px;
+}
+
+.card:hover {
+  transform: scale(1.12);
+  box-shadow: 1px 8px 20px rgba(255, 174, 0, 0.72);
+}
+
+/* Animaciones */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUpZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Footer */
+footer {
+  background: #770019;
+  color: white;
+  padding: 15px 0;
+  font-size: 1.2em;
+  margin-top: 50px;
+  font-family: 'englebert', sans-serif;
+}
