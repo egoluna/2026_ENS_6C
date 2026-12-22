@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amparo Rodriguez</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/ampi.png" alt="Ona Alric" class="foto-perfil" />
+      <h1>Amparo Rodriguez</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+         En clase soy bastante tranquila, a veces un poco tímida, pero también me gusta hablar y compartir momentos con mis compañeros. Suelo prestar atención, aunque a veces me distraigo o me cuelgo hablando. Trato de cumplir con las actividades y dar lo mejor de mí. No siempre me animo a participar, pero cuando entiendo un tema o tengo confianza, me gusta dar mi opinión.
+        </p>
+        <p>
+      <img src="recursos/fotos/girls.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Bad Bunni</li>
+        <li>Anuel AA </li>
+        <li>Quevedo</li>
+        <li>Rock Nacional</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Grey's anatomy (mi fav)</li>
+        <li>Bridgerton</li>
+        <li>Enola Holmes</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdoa.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Risas, Juegos, Infancia e inocencia asi recuerso mi paso al jardin</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Ahi para la etapa del primario comenzaron a haber nuevas responabilidades y a formarme como persona</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Una etapa llena de errores y aprendizajes donde te sueltan para que aprendas pero te acompañan para hacerte sentir segura</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+ <!-- Sección Carrusel -->
+        <section class="momentos">
+            <h2>Camino de casa</h2>
+            <div class="carousel-fade">
+              <div class="slide active">
+                <img src="recursos/fotos/512.jfif" alt="Momento 1">
+                <div class="caption">
+                    <h3>Cole</h3>
+                    <p>Mi transporte</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/bajo.jpeg" alt="Momento 2">
+                <div class="caption">
+                    <h3>Me bajo</h3>
+                    <p>Las veredas de siempre</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/canina.jpeg" alt="Momento 3">
+                <div class="caption">
+                    <h3>Cantina</h3>
+                    <p>Los mejores menus</p>
+                  </div>
+              </div>
+              <div class="slide">
+                <img src="recursos/fotos/paio.jpeg" alt="Momento 4">
+                <div class="caption">
+                    <h3> El patio</h3>
+                    <p>Siempre tomando sol</p>
+                  </div>
+              </div>
+              <button class="prev"></button>
+              <button class="next"></button>
+            </div>
+          </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí a tolerar más a la gente.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que no confíen en todos y en todo, y que tengan una mirada autocrítica.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar a mis amigas, las risas y los recuerdos.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
