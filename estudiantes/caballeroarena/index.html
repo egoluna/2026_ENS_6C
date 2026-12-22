@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mara Antonella Caballero Arena</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Yo estudiante.jpg" alt="Mara Caballero" class="foto-perfil" />
+      <h1>Mara Antonella Caballero Arena</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Me llamo Mara, disfruto mucho de ver películas y leer.
+        </p>
+        <p>
+          Curso el ultimo año de secundaria y voy a estudiar psicología en la Universidad Favaloro. La elegí porque se enfoca en Neurociencias, uno de los temas que me fascina investigar.
+        </p>
+      </div>
+      <img src="recursos/fotos/Favaloro.jpg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Eminem </li>
+        <li>Humbe </li>
+        <li>Coldplay </li>
+        <li>Trueno </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Fractura </li>
+        <li>La sustancia </li>
+        <li>El juego del calamar </li>
+        <li>Corre </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/Audio1.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Una etapa donde disfruté mucho de mis primeros amigos/as y donde no paraba de jugar. </p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Jardin.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>El periodo escolar más lindo que tuve.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Primaria.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Un momento de mi vida que logré mushisimos objetivos</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Secundaria.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/paso 1.jpg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Voy en auto</h3>
+                  <p>Cada tarde...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/paso2.jpg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Al parque</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/paso 3.jpg" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llego a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que encontrar tu pasión es la sensación personal más hermosa que podés sentir.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que no hay nada parecido que puedan experimentar como esta etapa adolescente de risas y amigos. Y por eso hay que disfrutarlo lo más que se pueda.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+        <div class="acordeon-contenido">
+          <p>Los mates de amigos durante la clase y la amabilidad y complicidad con los profesores.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

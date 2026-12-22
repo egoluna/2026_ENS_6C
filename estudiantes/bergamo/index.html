@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luz Bergamo</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/estudiante01.jpg" alt="Luz Bergamo" class="foto-perfil" />
+      <h1>Luz Bergamo</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+         Soy Luz, estoy cursando mi último año de secundaria y, como todos, fui viviendo un montón de experiencias que me hicieron crecer. Estos años estuvieron llenos de momentos buenos, algunos difíciles y otros que seguramente voy a recordar por mucho tiempo.
+        <p>
+          Me llevo recuerdos, amistades, risas, anécdotas y aprendizajes que fueron parte de esta etapa. Aunque a veces el colegio se hizo pesado, sé que todo lo vivido forma parte de una etapa que está llegando a su fin y que voy a extrañar.
+      <img src="recursos/fotos/historia1.JPG" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Habia una vez - indio solari, los fundamentalistas del aire acondicionado </li>
+        <li>Mas alla- callejeros </li>
+        <li>Suerte- Don osvaldo</li>
+        <li>Hoy- callejeros</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Casi Angeles </li>
+        <li>Floricienta </li>
+        <li>Love Rosie </li>
+        <li>Campus drivers</li>
+      </ol>
+    </section>
+    <section class="podcast">
+      <h2>ANECDOTA</h2>
+      <audio controls> 
+        <source src="recursos/audios/WhatsApp Ptt 2026-12-04 at 21.48.57.ogg" />
+       </audio>
+       </section>
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Siempre muy contenta, me encantaba estar con mis amiguitos y jugar a lo que sea, porque a esa edad todo nos divertia. Recuerdo que siempre en los actos lloraba porque era muy timida.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin01.jpg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Nuevos comienzos, nuevas amistades todo fue muy lindo. Recuerdo que en primero teni que actuar de dama antigua y no quise subir al escenario.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria01.jpg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>La mejor estapa, los ultimos años fueron los mejores sin dudad. UPD, BARILOCHE, todo lo supimos disfrutar muy bien, me llevo lindas amistades que hce en este camino.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria01.jpg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/lugar1.jpg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Todas las mañanas con lindas vistas.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/escuela.jpg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué vas a extrañar mas y menos?</button>
+        <div class="acordeon-contenido">
+          <p>AVoy a extrañar compartir todo con mis amigos, y lo que menos voy a extrañar son los examenes.</p>
+        </div>
+
+        <button class="acordeon-btn">Cuál es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Mi lugar favorito es el sillon verde del hall.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué aprendizaje te deja la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p> Aprender a convivir con ms compañeros. </p>
+        </div>
+
+         <button class="acordeon-btn">¿Qué se siente que nos vas a volver a ver las mismas personas todos los días?</button>
+        <div class="acordeon-contenido">
+          <p>muy triste ya que fueron tres años juntos.</p>
+         </div>
+
+         <button class="acordeon-btn">¿Qué se siente entrar en esta nueva etapa de la vida?</button>
+        <div class="acordeon-contenido">
+          <p>Una mezcla de emociones, mas que nada nervios al pensar en lo que se viene.</p>
+         </div>
+
+        <button class="acordeon-btn">¿Qué momento de estos años te gustaría poder volver a vivir?</button>
+        <div class="acordeon-contenido">
+          <p>De este año me gustaria volver a vivir mi viaje a Bariloche.</p>
+         </div>
+
+        <button class="acordeon-btn">¿Hay algo que te hubiera gustado hacer y te quedó pendiente durante la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Me hubiera gustado no ser tan vergonsoza ya que senti que me perdi algunas cosas.</p>
+         </div>
+
+         <button class="acordeon-btn">¿Qué persona de la escuela sentís que influyó más en vos y por qué?</button>
+        <div class="acordeon-contenido">
+          <p>No hay una sola persona, siento que desde 4to año muchas personas hicieron que mi vida cambiara para mejor.</p>
+         </div>
+
+         <button class="acordeon-btn">Si pudieras darle un consejo a tu versión de primer año, ¿qué le dirías?</button>
+        <div class="acordeon-contenido">
+          <p>Que no se deje llevar or lo que dicen los demas y que disfute mas.</p>
+         </div>
+
+          <button class="acordeon-btn">¿Cómo te gustaría que te recuerden tus compañeros cuando termine esta etapa?</button>
+        <div class="acordeon-contenido">
+          <p>Como una persona alegre siempre. </p>
+         </div>
+
+          <button class="acordeon-btn">¿Te sentís preparado para soltar las cosas de la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Sinceramente no lo estoy. </p>
+         </div>
+         
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

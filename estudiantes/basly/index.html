@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lara Basly</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/foto perfil 2.jpeg" alt="Lara Basly" class="foto-perfil" />
+      <h1>Lara Basly</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          ¡Hola! Soy Lara, una estudiantes de la Escuela Normal Superior. Tengo 18 años y actualmente estoy cursando mi último año de secundaria y estoy agradecida de poder decir que tuve un muy buen transcurso por la secundaria, voy a extrañar mucho este lugar.
+        </p>
+        <p>
+          Me considero una persona con múltiples intereses... me gusta mucho el arte (tocar la guitarra, la música, pintar,dibujar,escribir,actuar,bailar, la lectura y el cine) y también el deporte (hago voley en Estudiantes, voy al gimnasio y me gusta jugar al fútbol). Disfruto pasar tiempo con mi familia y amigos, me encanta el mar y también los animales ¡Espero convertirme en una gran bióloga!
+        </p>
+      </div>
+      <img src="recursos/fotos/historia lara.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Los piojos</li>
+        <li>Babasónicos</li>
+        <li>Lana del Rey </li>
+        <li>Rock nacional </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series favoritas</h2>
+      <ol>
+        <li>How i met your mother </li>
+        <li>Coraline</li>
+        <li>Titanic</li>
+        <li>Valiente </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>"Vas a Bailar de Ciro y los Persas, una letra para reflexionar"</h2>
+      <audio controls>
+        <source src="recursos/audios/audio lara.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Hermosa etapa, llena de alegría, risas, juegos y mimos. Que importante es recordar y cuidar nuestro niño interior.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardín.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Recuerdo la inocencia, los recreos llenos de juegos, chistes y picnics.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Que etapa tan profunda, complicada y hermosa y transformadora a la vez. En la secundaria creas quien sos y te llevas de los recuerdos más inolvidables.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/secundaria 3.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/foto parada.jpeg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Cada mañana...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/secundaria.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué vas a extrañar mas y menos?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que más voy a extrañar va a ser la gente, mis amigos, los profes, preces, etc. y también el espacio físico de la escuela en sí; y lo que menos voy a extrañar van a ser los horarios complicados.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cuál es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>La biblioteca.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué aprendizaje te deja la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Mi paso por la secundaria me enseñó que crecer no siempre es fácil, hay que dejar cosas atrás y muchas veces no vas a querer, personas llegan y se va todo el tiempo, etc. pero lo más importante que me enseñó es a ser fiel a mi misma, expresar mis propias ideas, tener criterio propio, a cuidarme y apostar por lo que me hace bien.</p>
+        </div>
+      </div>
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué se siente que nos vas a volver a ver las mismas personas todos los días?</button>
+        <div class="acordeon-contenido">
+          <p>Un poco nostálgico, pero me entusiasma saber que voy a compartir un nuevo espacio con nuevas personas.</p>
+        </div>
+        <div class="acordeon">
+        <button class="acordeon-btn">¿Qué se siente entrar en esta nueva etapa de la vida?</button>
+        <div class="acordeon-contenido">
+          <p>Se siente una mezcla de ansiedad, emoción, miedo y entusiasmo.</p>
+        </div>
+        <div class="acordeon">
+        <button class="acordeon-btn">¿Qué momento de estos años te gustaría poder volver a vivir?</button>
+        <div class="acordeon-contenido">
+          <p>Me gustaría revivir Bariloche, el PDP, las juntadas y risas en la escuela con mis amigos en 5to año y las clases de rock del año pasado.</p>
+        </div>
+        <div class="acordeon">
+        <button class="acordeon-btn">¿Hay algo que te hubiera gustado hacer y te quedó pendiente durante la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>
+            Creo que no me quedó nada pendiente por hacer, hice todo lo que me hubiera gustado.
+          </p>
+        </div>
+        <div class="acordeon">
+        <button class="acordeon-btn">¿Qué persona de la escuela sentís que influyó más en vos y por qué?</button>
+        <div class="acordeon-contenido">
+          <p>Principalmene profes, entre ellos: vane (matemático 6to),Pablo (naturales 2do), Sagasti (Cultura y estéticas contemporaneas 6to), Laura (prece 6to), Elizabeth (informática 6to) la gente de la biblioteca. Principalmente por su forma de ser y las enseñanzas que me dejaron.</p>
+        </div>
+        <div class="acordeon">
+        <button class="acordeon-btn">Si pudieras darle un consejo a tu versión de primer año, ¿qué le dirías?</button>
+        <div class="acordeon-contenido">
+          <p>Que aproveche todos los espacios que la escuela brinda (biblioteca,radio,compus,estudio de grabación,etc) y que no cambien su forma de ser o hagan cosas por querer encajar.</p>
+        </div>
+        <div class="acordeon">
+        <button class="acordeon-btn">¿Cómo te gustaría que te recuerden tus compañeros cuando termine esta etapa?</button>
+        <div class="acordeon-contenido">
+          <p>Como una persona amable.</p>
+        </div>
+        <div class="acordeon">
+        <button class="acordeon-btn">¿Te sentís preparado para soltar las cosas de la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Sí, creo que es una estapa que necesito cerrar en me vida, sin embargo, nunca se terminan de soltar las cosas de la secundaria, quedaran los recuerdos en mí guardados para siempre.</p>
+        </div>
+        
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
