@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amaro vidal</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/foto perfil.jpeg" alt="Amaro Vidal" class="foto-perfil" />
+      <h1>Amaro Vidal</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Amaro en su día en la escuela, él suele compartir momentos con sus compañeros, tomar mate y jugar al truco. No siempre dedica mucho tiempo al estudio, pero intenta llevar adelante las actividades escolares y disfrutar de cada momento.
+
+Como está transitando su último año, trata de aprovechar al máximo esta etapa. Le gusta divertirse, compartir risas y pasarla bien con sus compañeros, porque sabe que son momentos que después va a recordar con mucho cariño.
+        </p>
+        <p>
+          
+        </p>
+      </div>
+      <img src="recursos/fotos/mini portada.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Juguete- renzo ED </li>
+        <li>Aprenderas a lloras- los palmeras </li>
+        <li>Gonzalo Nawel </li>
+        <li>Ni una sola palabra- Tropitango</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Proyecto X </li>
+        <li>The amazing spiderman </li>
+        <li>Ted 2</li>
+        <li>Rapidos y Furiosos 5 </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/audio anecdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Anécdotas, recuerdos o mensajes de esta etapa...</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/foto jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>amigos q todavia siguen siendo amigos</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/foto primaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>los amigos q tengo ahora no se olvidan...</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/foto secundaria.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/cas por donde pas.jpeg" alt="Momento 1">
+              <div class="caption">
+                  <h3>esquina en la q doblo</h3>
+                  <p>Cada mañana pasar por esa casa y tener el recuerdo de entrar de chiquito, fui con un amigoo, era la casa del primo, nunca vi una casa tan grande.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/escuela.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela dsps de educacion fisica</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué vas a extrañar mas y menos?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar hacerle jodas a mis compañeros y no voy a extrañar a algunos profes.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cuál es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>El patio</p>
+        </div>
+        <button class="acordeon-btn">¿Qué aprendizaje te deja la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendi ser una persona de verdad</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué se siente que no vas a volver a ver las mismas personas todos los días?</button>
+        <div class="acordeon-contenido">
+          <p>se siente feo pero tratando de llevarlo, sabiendo q voy a seguir estando con mis amigos</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué se siente entrar en esta nueva etapa de la vida</button>
+        <div class="acordeon-contenido">
+          <p>se siente raro, pero me gusta, la verdad no la quiero terminar pero son cosas q suceden asi.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué momento de estos años te gustaría poder volver a vivir?</button>
+        <div class="acordeon-contenido">
+          <p>6to año, sin dudas</p>
+      </div>
+
+
+      <button class="acordeon-btn">¿Hay algo que te hubiera gustado hacer y te quedó pendiente durante la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Nada, cumpli mis objetivos</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué persona de la escuela sentís que influyó más en vos y por qué?</button>
+        <div class="acordeon-contenido">
+          <p>todos mis amigos q siempre estuvieron, pq nunca me dejaron solo y encontre un apoyo en ellos.</p>
+
+
+          <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que trabajar en equipo y escuchar a los demás hace que todo sea más fácil y divertido.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten cada momento y no se preocupen tanto por los errores; son parte del aprendizaje.</p>
+
+
+          <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendí que trabajar en equipo y escuchar a los demás hace que todo sea más fácil y divertido.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que disfruten cada momento y no se preocupen tanto por los errores; son parte del aprendizaje.</p>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
