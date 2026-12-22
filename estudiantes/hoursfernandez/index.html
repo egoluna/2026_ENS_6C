@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juana Hours Fernández</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/perfil.png" alt="Juana Hours" class="foto-perfil" />
+      <h1>Juana Hours Fernández</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Tengo dieciocho años, voy a clases de piano y de pádel. Vivo con mi mamá, mi hermano y mi perro Vicente.
+        </p>
+        <p>
+          No me gusta mucho mirar series ni películas, me gusta más escuchar música y cada tanto ir al teatro.
+        </p>
+      </div>
+      <img src="recursos/fotos/marcha.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Respect - Aretha Franklin </li>
+        <li>Cha, cha, muchacha - Rubén Rada </li>
+        <li>You are just in love - Irving Berlin </li>
+        <li>Volare - Domenico Modugno </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li>Caballos salvajes (Dir. Marcelo Piñeyro, 1995)</li>
+        <li>El gran dictador (Dir. Charles Chaplin, 1940)</li>
+        <li>Ladrón de bicicletas (Dir. Vittorio De Sica, 1948)</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/Anécdota.ogg" type="audio/mpeg" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>De jardín me acuerdo que se decía que si te dormías te llevaban al cuarto de las monjas (era un colegio católico), jaj, era cierto que te dejaban en una pieza cerca del aula, me habrá pasado alguna vez, pero yo nunca vi una monja ahí.</p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Jardin.jpeg" alt="Foto Jardín"
+      width="90%">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Me acuerdo que el patio de mi colegio estaba dividido por una cinta azul, había una zona para correr y otra para comer.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Primaria.jfif" alt="Foto Primaria"
+      width="80%">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Es difícil elegir un único recuerdo sobre esta etapa, la tengo muy fresca y cuesta verla con distancia. En ciclo básico yo iba al "I", y en ciclo superior u orientado al "C". Cambié mucho a lo largo de toda esta etapa, en mi cronología personal, mi secundario se dividiría entre los primeros tres años (o quizás los primeros dos y el uno, no tengo tan fresco el ciclo básico), el cuarto, y los últimos dos. Y me egreso muy contenta de haber elegido la Escuela Normal y la orientación en humanidades y ciencias sociales. Me siento afortunada de que haya muchas cosas que deseo recordar de mi paso por el Normal. Ojalá no subestimar lo que viví en el futuro.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/Normal-ActoFindeAño.jpeg" alt="Foto Secundaria"
+      width="100%";>
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/Corrientes.png" alt="Momento 1">
+              <div class="caption">
+                  <h3>Corrientes</h3>
+                  <p>Cada mediodía... (se ve muy empañado, no sé por qué)</p>
+                </div>
+            </div>
+            <div class="slide active">
+              <img src="recursos/fotos/Alvarado y 11 de Abril.png" alt="Momento 1">
+              <div class="caption">
+                  <h3>Alvarado y 11 de Abril</h3>
+                  <p>Cada mediodía...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/Entrada.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Tratando de no llegar muy tarde.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/Zapiola.jpeg" alt="Momento 3">
+              <div class="caption">
+                  <h3>11 de abril y Zapiola</h3>
+                  <p>La esquina donde me dejaban y donde me dejan y me buscan.</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué vas a extrañar más y qué menos de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Lo que menos voy a extrañar seguro sea tener dos horas seguidas de PICS los lunes, y lo que más extrañaré será ver a algunos profes y la rutina un poco más contenida del secundario.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cuál es tu lugar favorito del colegio?</button>
+        <div class="acordeon-contenido">
+          <p>El aula, ya sea la que tuvimos en cuarto, quinto o ahora en sexto, y los pasillos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué sentís respecto a que no vas a volver a ver a las mismas personas todos los días?</button>
+        <div class="acordeon-contenido">
+          <p>Es raro, creo que todavía no lo sé.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué se siente estar por entrar en esta nueva etapa?</button>
+        <div class="acordeon-contenido">
+          <p>No me genera tanta angustia como a principio de año, confío en que no me irá tan mal y quiero ver con qué me encuentro sin olvidarme de lo que ya viví. Tengo cierta incertidumbre, pero de momento me gusta pensar en cómo voy a vivir estas vacaciones.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué momento de estos años te gustaría volver a vivir?</button>
+        <div class="acordeon-contenido">
+          <p>Me gustaría volver a vivir el acto por los 120 años de la Escuela Normal que se celebró en septiembre, y también el acto de fin de año 2026 del 4/12, además del último día de clases el 3/12.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Hay algo que te hubiera gustado hacer y te quedó pendiente durante la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Creo que me quedó pendiente participar en el Concejo Deliberante Joven, no estoy segura, pero quizás me habría ayudado a entender ciertas cosas acerca de cómo funciona la ciudad, pero no fui porque no se me ocurría una propuesta interesante u original y me parecía que los plazos siempre son medio acotados y no me gusta estar a las apuradas.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Te sentís preparado/a para soltar las cosas de la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>No creo que vaya a soltarlo todo, algunas cosas me parece que vale la pena llevarlas conmigo.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Hay algo que te hubiera gustado hacer y te quedó pendiente durante la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p>Creo que me quedó pendiente participar en el Concejo Deliberante Joven, no estoy segura, pero quizás me habría ayudado a entender ciertas cosas de cómo funciona la ciudad y de las que no estoy tan segura, pero no fui porque no se me ocurría una propuesta interesante u original y me parecía que los plazos siempre son medio acotados y no me gusta estar a las apuradas.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

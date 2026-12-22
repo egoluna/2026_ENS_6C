@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mia Labrin</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/Mia Labrin(recortada).jpeg" alt="Alan Alvarez" class="foto-perfil" />
+      <h1>Mia Labrin</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Se destacó por ser una persona muy sociable, alegre y cariñosa. Siempre dispuesta a compartir risas y buenos momentos con sus compañeros, se caracteriza por su simpatía y por ser una buena compañera. 
+        </p>
+        <p>
+          A lo largo de la secundaria fue creciendo y cambiando, tanto en su forma de ser como en sus vínculos. Se lleva recuerdos inolvidables de las amistades, las fiestas y todos los momentos compartidos con sus compañeros, que hicieron de esta etapa una de las más lindas.
+        </p>
+      </div>
+      <img src="recursos/fotos/todos juntos fiesta.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li> Bad Bunny </li>
+        <li> Anuel AA </li>
+        <li> Omar Courtz </li>
+        <li> Ñengo Flow </li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li> El stand de los besos </li>
+        <li> A todos los chicos que me enamore </li>
+        <li> El maleficio </li>
+        <li> Chucky </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/audio mia 2026 4DICIEMBRE/audio mia 2026 ! 4 diciembre.mp3" />
+        Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p> Recuerdo cantar las canciones del jardin, jugar en el patio y compartir con mis compañeros. </p>
+    <!-- Ejemplo para galería de fotos -->
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin 2.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p> En la primaria compartí muchos momentos lindos y divertidos. Tuve la suerte de seguir con varios compañeros del jardín, con quienes crecí y viví muchas experiencias. Fue una etapa llena de recuerdos, amistades y risas que siempre voy a llevar conmigo</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/yoprimaria.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p>Desde el jardín hasta la secundaria compartí esta hermosa etapa con muchos compañeros que me acompañaron durante años. Crecí, cambié y viví momentos inolvidables, desde las risas en el aula hasta todas las fiestas que disfrutamos juntos. Me llevo amistades, recuerdos y una parte de cada uno de ellos que siempre va a quedar conmigo.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/todas secu.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/estomba y gorrit.jpeg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Todos los mediodias caminando hacia la escuela con otras amigas.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/mitre y 11 de abril.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Espero a mi amiga valen a que baje de su colectivo para irnos todas juntas.</h3>
+                  <p>Las mejores cuadras con amigas.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/todos adentro.jpeg" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>Nos reencontramos con nuestros amigos, alumnos, profesores y directivos:</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Qué aprendizaje te deja la escuela?</button>
+        <div class="acordeon-contenido">
+          <p>Aprendi a estudiar, ser responsable y compañera con los demas. Aparte aprendi lo lindo y hermoso que fue esta etapa.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cuál es tu lugar favorito en la escuela?</button>
+        <div class="acordeon-contenido">
+          <p> Mi lugar favorito en la escuela es el banquito que esta en la esquina del patio o la huerta. </p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más y que vas a extrañar menos?</button>
+        <div class="acordeon-contenido">
+          <p>Voy a extrañar todas las risas, charlas y momentos con mis amigos, lo que menos voy a extrañar son los retos de los profesores.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué se siente saber que ya no vas a ver a las mismas personas todos los dias?</button>
+        <div class="acordeon-contenido">
+          <p>Siento tristeza porque voy a extrañar a la mayoria de las personas, la rutina, los lindos momentos y risas que tenemos. Pero se que también es el cierre de una hermosa etapa.</p>
+        </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

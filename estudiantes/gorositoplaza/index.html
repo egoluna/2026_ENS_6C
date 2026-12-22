@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> Joaquin Gorosito </title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 02.10.34.jpeg" alt="Joaquin Gorosito" class="foto-perfil" />
+      <h1> Joaquin Gorosito </h1>
+      <p>"Negro/Goro"</p>
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+       El ciclo y la escuela normal, mis ultimos 4 años de secundaria, estos 4 años de mi vida fueron mayormente dentro de esta escuela, momentos graciosos, tristes, recuerdos y memorias que me van a quedar para la vida, experiencias y cosas que me marcaron o me hicieron ser quien soy hoy, personas que puedo considerar amigos y otras que incluso diria que los siento como familia. Aunque no todo fue bueno, de lo malo se aprende y lo que realmente fue bueno nunca se olvida, estoy agradecido con la escuela por esa oportunidad de entrar, agradecido con mis viejos por insistirme y a mi yo chiquito por decir que si pero sobretodo agradecido con aquellos que hicieron de mi paso por el secundario una etapa significante en mi vida
+        </p>
+      </div>
+      <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 02.05.09.jpeg" alt="en clase" class="imagen-lateral" />
+    </section>
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li> Reggeton/Urbano </li>
+        <li> Trap/Rap  </li>
+        <li> Corridos Tumbados </li>
+        <li> Hip Hop</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series  que he mirado</h2>
+      <ol>
+        <li> Mentalista </li>
+        <li> Sabuesos </li>
+        <li> Avengers Endgame </li>
+        <li> Lupin </li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/WhatsApp Ptt 2026-12-02 at 02.27.35.ogg" type="audio/mpeg" />
+       
+      </audio>
+    </section>
+
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'secundaria')">Secundaria</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Recuerdo: Foto del primer dia de mi ultimo año de Jardin, me acuerdo a mis viejos felices por poder verme crecer y estar a un paso de terminar eh iniciar esa etapa, mientras que yo me sentia nervioso por como podia ser este año pero ancioso por poder ver a mis amigos despues de las vacaciones o ver si habia nuevos compañeros en la salita</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 01.59.48 (1).jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p> La primaria esta etapa intermedia donde pasas de no tener responsabilidades a tener algunas pero nunca tantas como lo que te espera a futuro, una etapa donde pude formar gran parte de mi persona y vivir experiencias que hoy en dia me hacen ser quien soy, aunque casi no me acuerdo de mis compañeros y son solo algunos viejos amigos con los que tengo contacto pero los guardo y aprecio siempre, aca descubri mucho de mis gustos, mis talentos y capacidades como asi tambien pude a poco introducirme en lo que iba a ser la vida que me esperaba en los proximos años ya sea como niño o como adolescente</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 01.59.47.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Secundaria -->
+  <div id="secundaria" class="tab-content">
+    <h3>Etapa: Secundaria</h3>
+    <p> Recuerdo: Esta foto la sacamos hace unas pocas clases despues de invitar a nuestra preceptora a la fiesta de egresados, elegi esta foto en especifico porque sexto fue el año al que menos pude asistir a la escuela pero a su vez fue el mismo año donde pude conectar mas con ella, con los profesores, con los directivos, los preceptores que siempre me bancan, sacan charla o nos ayudan en cada momento, sobretodo nuestra preceptora Laura que hace detalles lindos por todos, la rema para que nos vaya bien y en las situaciones mas dificiles pone de ella o nos acompaña para que podamos poner de nosotros tambien, con mis compañeros que realmente nos unimos mucho mas de un momento a otro y pasar tiempo con ellos me hace pensar que me hubiera gustado poder tener ese vinculo desde antes, un curso hermoso y un año hermoso no cambiaria a nadie ni nada, siempre 6to C</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 02.05.10.jpeg" alt="Foto Secundaria">
+    </div>
+  </div>
+</section>
+
+        <!-- Sección Camino a casa -->
+        <section class="momentos">
+          <h2>Mi camino a la escuela.. </h2>
+          <div class="carousel-fade">
+            <div class="slide active">
+              <img src="recursos/fotos/WhatsApp Image 2026-12-02 at 10.15.12.jpeg" alt="Momento 1">
+              <div class="caption">
+                  <h3>Parada de colectivo</h3>
+                  <p>Cada mañana...</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/escuela.jpeg" alt="Momento 2">
+              <div class="caption">
+                  <h3>Escuela</h3>
+                  <p>Los mejores recuerdos con amigos.</p>
+                </div>
+            </div>
+            <div class="slide">
+              <img src="recursos/fotos/esquina.JPG" alt="Momento 3">
+              <div class="caption">
+                  <h3>Llegando a la escuela</h3>
+                  <p>11 de abril y Zapiola</p>
+                </div>
+            </div>
+            
+            
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+          </div>
+        </section>
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Reflexiones del año</h2>
+
+      <div class="acordeon">
+        <button class="acordeon-btn">¿Que vas a extrañar mas y menos?</button>
+        <div class="acordeon-contenido">
+          <p> Lo que mas voy a extrañar va a ser el pasar casi todo el dia con mis compañeros y entretenerme en esas tardes o momentos que ahora van a dejar de ser tan recurrentes y lo que menos voy a extrañar son los saludos de bienvenida que tardan 40 años y aburren</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cual es tu lugar favorito de la escuela?</button>
+        <div class="acordeon-contenido">
+          <p> La Cantina.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Que aprendizaje te deja la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p> Que aunque no todo tenga respuesta o solucion de una o no todo se pueda en el momento, con esfuerzo y esmero todo se logra.</p>
+        </div>
+
+                <button class="acordeon-btn">¿Que se siente saber que no vas a volver a ver a las mismas personas?</button>
+        <div class="acordeon-contenido">
+          <p> Aveces en el año me lo puse a pensar y llega a ser bastante triste ese momento, pero espero que el grupo pueda seguir unido despues de la escuela.</p>
+        </div>
+
+                <button class="acordeon-btn">¿Que se siente entrar en esta nueva etapa de la vida?</button>
+        <div class="acordeon-contenido">
+          <p> Me entusiasma a la par que tambien se siente un poco el peso de lo que esta por venir, soy consciente que es algo nuevo talvez o incluso mas dificil o con mas responsabilidades pero es algo que llevo esperando bastante tiempo y me siento preparado para avanzar .</p>
+        </div>
+
+        <button class="acordeon-btn">¿Qué momento de estos años te gustaría poder volver a vivir?</button>
+        <div class="acordeon-contenido">
+          <p> Las horas de clase jugando al truco aunque sabemos que tenemos tarea o estamos jugados con algunas materias, la despreocupacion y la espontaniedad del momento hacen todo mas divertido siempre.</p>
+        </div>
+
+         <button class="acordeon-btn">¿Hay algo que te hubiera gustado hacer y te quedó pendiente durante la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p> No, la verdad siento que pude lograr y hacer todo lo que quise o me propuse, nunca me heche para atras ni tuve miedo de dar un paso o hacer algo que queria.</p>
+        </div>
+
+          <button class="acordeon-btn">¿Qué persona de la escuela sentís que influyó más en vos y por qué?</button>
+        <div class="acordeon-contenido">
+          <p> No puedo nombrar a una sola, tengo que nombrar a mi grupo mas cercano, leon, ciro, marchese, franco y maxi, personas con las que comparti estos 3 años y me rodee de ellos en momentos malos o buenos, aprendi y vi cosas en ellos que hoy puedo ver en mi o apreciar en las demas cosas de mi alrededor, sin ellos los 3 años no serian lo mismo, mucho menos los momentos que hoy me llevo y me guardo.</p>
+        </div>
+
+         <button class="acordeon-btn">Si pudieras darle un consejo a tu versión de primer año, ¿qué le dirías?</button>
+        <div class="acordeon-contenido">
+          <p> Que disfrute el mismo y tambien de el tiempo con los demas, que aunque sea dificil al principio, que tenga miedo, se sienta mal, lo vea complicado o crea que va a resultar diferentes que aun asi intente lo que se proponga, que aprecie a sus amigos porque si algun dia siente que no puede con alguna cosa ellos le van a hacer saber que los tiene a su alrededor para lo que sea.</p>
+        </div>
+
+             <button class="acordeon-btn">¿Cómo te gustaría que te recuerden tus compañeros cuando termine esta etapa?</button>
+        <div class="acordeon-contenido">
+          <p> Como un compañero con el que pudieron compartir esta etapa.</p>
+        </div>
+
+           <button class="acordeon-btn">¿Te sentís preparado para soltar las cosas de la secundaria?</button>
+        <div class="acordeon-contenido">
+          <p> Me siento preparado para soltarlas pero no se si para dejarlas ir totalmente, es algo que me va a costar pero se que dando el primer paso lo demas el tiempo lo acomoda.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
